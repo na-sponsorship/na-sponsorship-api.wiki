@@ -1,24 +1,27 @@
 ## Dev Setup
-### 1. Install Postgres 11
+### Database
+### 1. Install
 `brew install postgres@11`
 
-### 2. Start database server
+### 2. Initialize
 `brew services start postgresql@11`
 
 or start on GUI through [Postgres.app](https://postgresapp.com/downloads.html) (download the version that supports pg v.11)
 
-### 3. Create the database
-- Connect postgres: `psql postgres` (-p XXXX to specify a port)
-- Create database: `CREATE noah_development;`
+### 3. Connect
+`psql postgres` (-p XXXX to specify a port)
+
+### 4. Create
+`CREATE noah_development;`
 
 In your `.env` file, your database should look something like this `DATABASE_URL = postgress://:@localhost:5432/noah_development`. (verify the port number)
 
-### 4. Yarn
+ 
+### 5. Yarn
 ```
 yarn
 yarn migrations:run
 yarn start:debug
-
 ```
 
 ----
