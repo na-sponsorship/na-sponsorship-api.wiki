@@ -21,3 +21,18 @@ yarn migrations:run
 yarn start:debug
 
 ```
+
+----
+
+## Creating an admin user
+POST request on `localhost:3000/admin/auth/register`
+with:
+```
+{
+  "username": "paul",
+  "password": "test",
+  "role": "Admin",
+  "firstName": “Paul",
+  "lastName": “Kim"
+}
+```
