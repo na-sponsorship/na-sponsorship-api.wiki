@@ -14,8 +14,10 @@ or start on GUI through [Postgres.app](https://postgresapp.com/downloads.html) (
 
 In your `.env` file, your database should look something like this `DATABASE_URL = postgress://:@localhost:5432/noah_development`. (verify the port number)
 
-### 4. Run
-`yarn migrations:run`
+### 4. Yarn
+```
+yarn
+yarn migrations:run
+yarn start:debug
 
-### 5. Start
-`yarn start:debug`
+```
