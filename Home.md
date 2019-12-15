@@ -1,5 +1,4 @@
 ## Dev Setup
-
 ### 1. Install Postgres 11
 `brew install postgres@11`
 
@@ -25,7 +24,8 @@ yarn start:debug
 ----
 
 ## Creating an admin user
-- POST request on `localhost:3000/admin/auth/register` with:
+1. Temporarily disable line to enable creating a user
+2. POST request on `localhost:3000/admin/auth/register` with:
 ```
 {
   "username": "paul",
