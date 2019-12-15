@@ -6,7 +6,7 @@
 ### 2. Start database server
 `brew services start postgresql@11`
 
-or start on GUI through Postgres.app https://postgresapp.com/downloads.html (download the version that supports pg v.11)
+or start on GUI through [Postgres.app](https://postgresapp.com/downloads.html) (download the version that supports pg v.11)
 
 ### 3. Create the database
 - Connect postgres: `psql postgres` (-p XXXX to specify a port)
